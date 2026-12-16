@@ -27,7 +27,7 @@
 
 Measured with esbuild. Smaller is better.
 
-| What you import                          | essential-eth@1.1.1 | ethers@6.17.0 | viem@2.58.13 | web3@4.16.0 |   ox@1.10.4   |
+| What you import                          | essential-eth@1.2.0 | ethers@6.17.0 | viem@2.58.13 | web3@4.16.0 |   ox@1.10.4   |
 | ---------------------------------------- | :-----------------: | :-----------: | :----------: | :---------: | :-----------: |
 | **Full library**                         |   **43.1 kB** 🏆    |   398.2 kB    |   418.8 kB   |  495.8 kB   |   866.7 kB    |
 | **Provider** (getBalance, getBlock, etc) |       30.8 kB       |   264.1 kB    |   310.0 kB   |  454.5 kB   | **7.9 kB** 🏆 |
@@ -174,7 +174,7 @@ Browsers:
 ```html
 
 <!-- index.html -->
-<script src="https://unpkg.com/essential-eth@1.1.1"></script>
+<script src="https://unpkg.com/essential-eth@1.2.0"></script>
 ```
       
 
