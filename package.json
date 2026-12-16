@@ -10,19 +10,36 @@
   "module": "./dist/index.js",
   "exports": {
     ".": {
-      "types": {
-        "import": "./dist/index.d.ts",
-        "require": "./dist/index.d.cts"
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
       },
-      "import": "./dist/index.js",
-      "require": "./dist/index.cjs"
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    },
+    "./utils": {
+      "import": {
+        "types": "./dist/utils.d.ts",
+        "default": "./dist/utils.js"
+      },
+      "require": {
+        "types": "./dist/utils.d.cts",
+        "default": "./dist/utils.cjs"
+      }
     },
     "./conversions": {
-      "types": {
-        "import": "./dist/conversions.d.ts"
+      "import": {
+        "types": "./dist/conversions.d.ts",
+        "default": "./dist/conversions.js"
       },
-      "import": "./dist/conversions.js"
-    }
+      "require": {
+        "types": "./dist/conversions.d.cts",
+        "default": "./dist/conversions.cjs"
+      }
+    },
+    "./package.json": "./package.json"
   },
   "types": "./dist/index.d.ts",
   "engines": {

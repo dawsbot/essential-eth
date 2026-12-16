@@ -1,27 +1,17 @@
 import { defineConfig } from 'tsup';
 
-export default defineConfig([
-  {
-    entry: {
-      index: 'src/index.ts',
-      utils: 'src/utils/index-utils.ts',
-      conversions: 'src/conversions/index.ts',
-    },
-    format: ['esm'],
-    dts: true,
-    splitting: true,
-    sourcemap: false,
-    clean: true,
-    outDir: 'dist',
-    treeshake: true,
+export default defineConfig({
+  entry: {
+    index: 'src/index.ts',
+    utils: 'src/utils/index-utils.ts',
+    conversions: 'src/conversions/index.ts',
   },
-  {
-    entry: ['src/index.ts'],
-    format: ['cjs'],
-    dts: false,
-    splitting: false,
-    sourcemap: false,
-    clean: false,
-    outDir: 'dist',
-  },
-]);
+  // "type": "module" → ESM gets .js/.d.ts, CJS gets .cjs/.d.cts
+  format: ['esm', 'cjs'],
+  dts: true,
+  splitting: true,
+  sourcemap: false,
+  clean: true,
+  outDir: 'dist',
+  treeshake: true,
+});
